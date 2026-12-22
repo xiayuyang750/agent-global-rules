@@ -68,7 +68,7 @@ AI 编码代理的毛病不止一类。这份仓库按问题性质拆成四层�
 | **项目开发质量约束** | 十条质量指标（可读性、可维护性、可扩展性……），配「遵循或说明」机制 | [`rules/01-quality.md`](rules/01-quality.md) |
 | **判断与执行原则** | 反谄媚、准确优先、根治 vs 权宜、最终决定权 | [`rules/02-judgment.md`](rules/02-judgment.md) |
 | **协作与验证流程** | 验收标准、逐项验证、教训沉淀、独立复核、结构约束、角色分工 | [`rules/03-collaboration.md`](rules/03-collaboration.md) |
-| **使用者档案**（非规则） | 身份、沟通偏好、设备环境、限制，可按需替换 | [`profiles/user-profile.md`](profiles/user-profile.md) |
+| **用户档案**（非规则） | 身份、沟通偏好、设备环境、限制，可按需替换 | [`profiles/user-profile.md`](profiles/user-profile.md) |
 
 三份规则各管一类问题，可以按需取用；03 在需要时会引用 02 的条目，所以不是彼此完全独立。个人档案只是背景信息，不是约束。
 
