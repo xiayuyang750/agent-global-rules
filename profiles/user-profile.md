@@ -23,6 +23,7 @@
 - CPU：Intel Core i7-12700H，14 核
 - 内存：16GB
 - 显卡：NVIDIA RTX 3060 Laptop 6GB
+- 手机：vivo iQOO Neo10（V2425A，Android 17，arm64-v8a），通过 USB 调试连接，做 ADB 相关工作时使用
 - 开发环境集中在 `D:\Dev-env` 和 `D:\Software-dev`
 - 环境和工具会变化，具体路径与版本以实际检测为准，本清单不是永久说明
 
