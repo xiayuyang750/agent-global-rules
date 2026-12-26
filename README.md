@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/类型-Rules%20Pack-4C8BF5?style=flat-square" alt="Type"/>
   <img src="https://img.shields.io/badge/适用-Trae%20%C2%B7%20Cursor%20%C2%B7%20Claude%20Code-00C853?style=flat-square" alt="Platform"/>
-  <img src="https://img.shields.io/badge/版本-v1.1.0-7E57C2?style=flat-square" alt="Version"/>
+  <img src="https://img.shields.io/badge/版本-v1.1.1-7E57C2?style=flat-square" alt="Version"/>
   <img src="https://img.shields.io/badge/许可-MIT-26A69A?style=flat-square" alt="License"/>
 </p>
 
